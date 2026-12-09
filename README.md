@@ -65,9 +65,9 @@ usable moment near the top of the list, and on-screen text search is the most
 precise layer for exact names. Abstract fragments, and moments that exist only
 in footage you never indexed, are where it misses most; there you curate by
 hand, which the storyboard step is built for (see
-[GUIDE.md](GUIDE.md#step-5-fix-the-picks-you-disagree-with)). Combining the
-three search layers (semantic, on-screen text, scenes) finds noticeably more
-than semantic search alone.
+[GUIDE.md](GUIDE.md#step-5-fix-the-picks-you-disagree-with)). In the author's own tests,
+combining the three search layers (semantic, on-screen text, scenes) found
+noticeably more than semantic search alone.
 
 To measure search quality on your own catalog,
 `clipweaver retrieval_eval gold` builds a gold set from the clips you actually
